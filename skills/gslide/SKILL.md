@@ -1,6 +1,6 @@
 ---
 name: gslide
-description: "Automate Google Slides generation via browser automation using the gslide CLI. Make sure to use this skill whenever the user wants to create slides, generate presentations, or make infographics in Google Slides — even if they just say 'ทำ slide', 'gen slide', 'make slides', 'create infographic', or 'Help me visualize'. Also use when the user has any content (NotebookLM notes, pasted text, a storytelling plan, a document, or just a topic) and wants to turn it into a visual presentation. Don't wait for the user to say 'gslide' explicitly — if they want slides, use this skill."
+description: "Automate Google Slides generation via browser automation using the gslide CLI. Use whenever the user wants slides, a presentation or an infographic in Google Slides, in any words, including turning existing content (notes, a document, a storytelling plan, or just a topic) into a visual deck."
 ---
 
 # gslide — Google Slides AI Generation
